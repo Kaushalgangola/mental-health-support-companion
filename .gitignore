@@ -1,0 +1,183 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Streamlit specific
+.streamlit/
+
+# Model cache and downloads
+models/
+.cache/
+*.bin
+*.safetensors
+*.json
+*.txt
+!requirements.txt
+!README.txt
+
+# Hugging Face cache
+~/.cache/huggingface/
+
+# Logs and data
+logs/
+*.log
+*.jsonl
+temp/
+exports/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Large model files
+*.pt
+*.pth
+*.onnx
+*.h5
+*.hdf5
+
+# API keys and secrets
+.env
+secrets.json
+api_keys.txt
+
+# User uploads and downloads
+uploads/
+downloads/
+
+# Temporary files
+tmp/
+*.tmp
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Mental Health App - Privacy Protection
+# User mood tracking data (sensitive)
+data/mood_tracking.db
+data/*.db
+data/*.sqlite3
+
+# User conversation logs (sensitive)
+logs/chat_history.jsonl
+logs/feedback.jsonl
+
+# User exported data (sensitive)
+mood_data_*.json
+chat_export_*.json
+exports/*.json
+exports/*.csv
+
+# Configuration with personal info
+config_local.py
+personal_config.py
