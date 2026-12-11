@@ -186,9 +186,12 @@ def handle_user_input():
     """Handle user input with mental health focus and crisis detection"""
     if prompt := st.chat_input("Share what's on your mind... I'm here to listen and support you 💙"):
         # Crisis detection
-        is_crisis = st.session_state.chat_handler.detect_crisis_situation(prompt)
-        if is_crisis and not st.session_state.crisis_mode:
+               
+        if st.session_state.chat_handler.detect_crisis_situation(prompt):
             st.session_state.crisis_mode = True
+            st.session_state.messages.append({"role": "user", "content": prompt})
+            st.session_state.messages.append({"role": "assistant",
+                "content": st.session_state.chat_handler.get_crisis_response()})
             st.rerun()
         
         # Add user message to session state
