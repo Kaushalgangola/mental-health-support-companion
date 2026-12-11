@@ -1,8 +1,0 @@
-{"session_id": "session_20251013_174155_7515", "timestamp": 1760357530.222881, "datetime": "2025-10-13T17:42:10.222880", "user_input": "hello", "assistant_response": "Error: Model not loaded. Please load the model first.", "metadata": {}}
-{"session_id": "session_20251013_174155_7515", "timestamp": 1760357845.8771975, "datetime": "2025-10-13T17:47:25.877197", "user_input": "hello", "assistant_response": " error LoadingModel : Hello.", "metadata": {}}
-{"session_id": "session_20251013_174155_7515", "timestamp": 1760357861.3772202, "datetime": "2025-10-13T17:47:41.377220", "user_input": "do yoi know me", "assistant_response": " error", "metadata": {}}
-{"session_id": "session_20251013_174155_7515", "timestamp": 1760357880.6345441, "datetime": "2025-10-13T17:48:00.634544", "user_input": "hello", "assistant_response": " hello", "metadata": {}}
-{"session_id": "session_20251013_174155_7515", "timestamp": 1760357896.5294237, "datetime": "2025-10-13T17:48:16.529423", "user_input": "who are you", "assistant_response": " who are you conversating?", "metadata": {}}
-{"session_id": "session_20251013_174155_7515", "timestamp": 1760357908.2120721, "datetime": "2025-10-13T17:48:28.212072", "user_input": "i want a help", "assistant_response": " i want a help", "metadata": {}}
-{"session_id": "session_20251013_175649_8409", "timestamp": 1760358460.2201347, "datetime": "2025-10-13T17:57:40.220134", "user_input": "hello", "assistant_response": "", "metadata": {}}
-{"session_id": "session_20251013_175649_8409", "timestamp": 1760358617.585544, "datetime": "2025-10-13T18:00:17.585544", "user_input": "i am having a headache", "assistant_response": "", "metadata": {}}
